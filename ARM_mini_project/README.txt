@@ -50,6 +50,24 @@ ACC:1001 LOGIN SUCCESS
 ACC:1001 BALANCE Rs.25000
 ACC:1001 WITHDRAW Rs.5000
 
+Block Diagram:
+
+4x4 Matrix Keypad
+        |
+        v
+     LPC2148 <---- RTC
+        |
+   +----+----+----------+
+   |         |          |
+   v         v          v
+  LCD      Buzzer     MAX232
+                         |
+                         v
+                         PC
+                    (UART Logging)
+
+Switch ---> EINT ---> LPC2148
+
 How to Run:
 1. Open the project in Keil.
 2. Build the project.
